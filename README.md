@@ -2,7 +2,7 @@
 
 Attack a small federated learning setup, then defend it, and measure both. Federated learning trains one model across many clients without collecting their data, but the updates the clients send can still be poisoned, can leak the data, and can hide a backdoor. This repo shows each attack working and tests the defences against it, with every number reported, including the ones that look bad.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.
 
 **This is not Flower.** The issue behind this repo asked for Flower plus differential privacy. This version is pure Python (standard library only), and the client and server classes use Flower's names (`fit`, parameters as lists) so a port is mechanical. A pip dry run of Flower 1.46.0 showed about 60 packages (grpc, protobuf, numpy, cryptography and more), and under this repo's rules that needs Andrew's OK first. See DECISIONS D1 and NEXT.md.
 
