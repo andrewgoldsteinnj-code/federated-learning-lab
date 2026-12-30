@@ -11,7 +11,7 @@ Read DECISIONS.md before starting work. Log finished work in PROGRESS.md.
 - Settings live in `fl/config.py` and are fixed before running. Do not tune them to improve a number. Report weak and negative results.
 - Honest labels: the code is not Flower, DP is client-level, and the models are tiny.
 - Plain writing: no em dashes, no filler. A test checks the em dash rule.
-- The README says it was built with Claude Code and reviewed by Andrew Goldstein, and lists known limits.
+- The README says it was built with Claude Code and lists known limits.
 - Andrew reviews and merges every change. Small and done beats big. New ideas go in NEXT.md.
 
 ## Workflow
